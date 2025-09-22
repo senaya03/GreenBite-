@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GreenBite promotes healthy living with nutritious recipes, mindful practices, and fitness tips to support your wellness journey.">
+
+    <title>Healthy Recipes - GreenBite</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">GreenBite</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="workout.html">Workout</a></li>
+                <li><a href="mindfulness.html">Mindfulness</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="recipes">
+            <h1>Healthy Recipes</h1>
+            <div class="filters">
+                <input type="text" id="search" placeholder="Search recipes...">
+                <select id="category">
+                    <option value="">All Categories</option>
+                    <option value="breakfast">Breakfast</option>
+                    <option value="lunch">Lunch</option>
+                    <option value="dinner">Dinner</option>
+                    <option value="snack">Snack</option>
+                </select>
+            </div>
+            <div id="recipe-cards" class="recipe-cards">
+                
+    <!-- Breakfast Recipes -->
+    <div class="recipe-card" data-category="Breakfast">
+        <img src="images/avotoastfinal.avif" alt="Avocado toast">
+        <div class="card-content">
+            <h3>Avocado Toast</h3>
+            <span class="category">Breakfast</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <div class="recipe-card" data-category="Breakfast">
+        <img src="images/oatmeelberry.webp" alt="Oatmeal with Berries">
+        <div class="card-content">
+            <h3>Oatmeal with Berries</h3>
+            <span class="category">Breakfast</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <div class="recipe-card" data-category="Breakfast">
+        <img src="images/yogurtparfait.webp" alt="Greek Yogurt Parfait">
+        <div class="card-content">
+            <h3>Greek Yogurt Parfait</h3>
+            <span class="category">Breakfast</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <!-- Lunch Recipes -->
+    <div class="recipe-card" data-category="Lunch">
+        <img src="images/chickensalad.webp" alt="Grilled Chicken Salad">
+        <div class="card-content">
+            <h3>Grilled Chicken Salad</h3>
+            <span class="category">Lunch</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <div class="recipe-card" data-category="Lunch">
+        <img src="images/quinoa.avif" alt="Quinoa Veggie Bowl">
+        <div class="card-content">
+            <h3>Quinoa Veggie Bowl</h3>
+            <span class="category">Lunch</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <div class="recipe-card" data-category="Lunch">
+        <img src="images/turkey.avif" alt="Turkey Sandwich">
+        <div class="card-content">
+            <h3>Turkey Sandwich</h3>
+            <span class="category">Lunch</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <!-- Dinner Recipes -->
+    <div class="recipe-card" data-category="Dinner">
+        <img src="images/salmon.avif" alt="Baked Salmon">
+        <div class="card-content">
+            <h3>Baked Salmon</h3>
+            <span class="category">Dinner</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <div class="recipe-card" data-category="Dinner">
+        <img src="images/vegstrfry.avif" alt="Vegetable Stir Fry">
+        <div class="card-content">
+            <h3>Vegetable Stir Fry</h3>
+            <span class="category">Dinner</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <div class="recipe-card" data-category="Dinner">
+        <img src="images/spagetti.avif" alt="Spaghetti with Tomato Sauce">
+        <div class="card-content">
+            <h3>Spaghetti with Tomato Sauce</h3>
+            <span class="category">Dinner</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <!-- Snack Recipes -->
+    <div class="recipe-card" data-category="Snack">
+        <img src="images/smoothie.avif" alt="Fruit Smoothie">
+        <div class="card-content">
+            <h3>Fruit Smoothie</h3>
+            <span class="category">Snack</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <div class="recipe-card" data-category="Snack">
+        <img src="images/hummus.avif" alt="Hummus & Veggies">
+        <div class="card-content">
+            <h3>Hummus & Veggies</h3>
+            <span class="category">Snack</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+
+    <div class="recipe-card" data-category="Snack">
+        <img src="images/enballs.avif" alt="Energy Balls">
+        <div class="card-content">
+            <h3>Energy Balls</h3>
+            <span class="category">Snack</span>
+            <button class="view-recipe">View recipe</button>
+        </div>
+    </div>
+</div>
+
+            
+        </section>
+    </main>
+
+    <div id="recipe-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-title">Recipes</h2>
+            <img id="modal-image" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Recipe image" style="width:100%; max-height:250px; object-fit:cover; margin-bottom:15px;">
+            <h3>Ingredients</h3>
+            <ul id="modal-ingredients"></ul>
+            <h3>Steps</h3>
+            <ol id="modal-steps"></ol>
+            <h3>Nutrition Info</h3>
+            <table id="modal-nutrition">
+                <tr><th>Nutrient</th><th>Amount</th></tr>
+            </table>
+        </div>
+    </div>
+
+    <footer class="footer">
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="mindfulness.html">Mindfulness</a>
+      <a href="workout.html">Workouts</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="newsletter">
+  <h3>Subscribe to our Newsletter</h3>
+  <div class="newsletter-form">
+    <input type="email" id="newsletter-email" placeholder="Enter your email">
+    <button id="subscribe-btn">Subscribe</button>
+  </div>
+  <p id="subscribe-msg"></p>
+   </div>
+
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 GreenBite Wellness | All Rights Reserved</p>
+    </div>
+  </footer>
+
+    <script src="js/scripts.js"></script>
+    <script src="js/recipes.js"></script>
+</body>
+</html>

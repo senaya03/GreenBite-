@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GreenBite promotes healthy living with nutritious recipes, mindful practices, and fitness tips to support your wellness journey.">
+
+    <title>Workout Generator - GreenBite</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">GreenBite</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="workout.html">Workout</a></li>
+                <li><a href="mindfulness.html">Mindfulness</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="workout">
+            <h1>Workout Generator</h1>
+            <form id="workout-form">
+                <label for="body-part">Body Part:</label>
+                <select id="body-part" required>
+                    <option value="" disabled selected>Select a body part</option>
+                    <option value="arms">Arms</option>
+                    <option value="legs">Legs</option>
+                    <option value="full-body">Full Body</option>
+                    <option value="core">Core</option>
+                </select>
+
+                <label for="equipment">Equipment:</label>
+                <select id="equipment" required>
+                    <option value="" disabled selected>Select an option</option>
+                    <option value="none">None</option>
+                    <option value="dumbbells">Dumbbells</option>
+                    <option value="resistance-bands">Resistance Bands</option>
+                </select>
+
+                <button type="submit" class="btn btn-primary">Generate Workout</button>
+            </form>
+
+            <div id="workout-plan" class="workout-plan">
+            </div>
+
+            <div id="countdown" class="countdown">
+            </div>
+
+            <audio id="beep-sound" src="beeeeeeeeeeeeeeeeeeeeeeeeeeeeeep.wav" preload="auto"></audio>
+        </section>
+    </main>
+
+    <footer class="footer">
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="mindfulness.html">Mindfulness</a>
+      <a href="workout.html">Workouts</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="newsletter">
+  <h3>Subscribe to our Newsletter</h3>
+  <div class="newsletter-form">
+    <input type="email" id="newsletter-email" placeholder="Enter your email">
+    <button id="subscribe-btn">Subscribe</button>
+  </div>
+  <p id="subscribe-msg"></p>
+   </div>
+
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 GreenBite Wellness | All Rights Reserved</p>
+    </div>
+  </footer>
+
+    <script src="js/scripts.js"></script>
+    <script src="js/workout.js"></script>
+</body>
+</html>
